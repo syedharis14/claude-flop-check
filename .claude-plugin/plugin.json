@@ -1,0 +1,8 @@
+{
+  "name": "flop-check",
+  "version": "0.1.0",
+  "description": "Says which step a YouTube long failed at (click, reach, opening, middle), compared with your own channel, and when the numbers are too small to tell.",
+  "author": {"name": "Agentwright", "url": "https://github.com/syedharis14"},
+  "repository": "https://github.com/syedharis14/claude-flop-check",
+  "license": "MIT"
+}

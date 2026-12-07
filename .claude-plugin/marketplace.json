@@ -1,0 +1,6 @@
+{
+  "name": "agentwright",
+  "description": "Free Claude Code plugins from the Agentwright channel.",
+  "owner": {"name": "Agentwright"},
+  "plugins": [{"name": "flop-check", "source": "./", "description": "Find the step your YouTube long failed at, from your own Studio numbers."}]
+}
